@@ -424,3 +424,6 @@ FodyWeavers.xsd
 # Local Python environment
 .venv/
 __pycache__/
+
+# secret
+.secret
